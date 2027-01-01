@@ -21,6 +21,8 @@ Projet du cours « Introduction au Machine Learning et Deep Learning », ENSIAS,
 
 Chacun fait l'analyse des erreurs de ses propres algorithmes.
 
+**Suivi des tâches :** [tableau GitHub Project](https://github.com/users/Ayman21-lar/projects/2)
+
 ## Organisation du dépôt
 
 | Dossier | Contenu |
