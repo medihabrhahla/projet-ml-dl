@@ -2,7 +2,7 @@
 
 Projet du cours « Introduction au Machine Learning et Deep Learning », ENSIAS, filière BI&A, 2026-2027.
 
-**Remise : jeudi 31 décembre 2026 à 9h**, imprimée et envoyée par e-mail dans un seul fichier `.zip` ou `.rar`.
+**Remise : lundi 4 janvier 2027 (heure à confirmer)**, imprimée et envoyée par e-mail dans un seul fichier `.zip` ou `.rar`.
 
 ## Sujet
 
