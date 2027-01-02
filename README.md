@@ -14,10 +14,10 @@ Projet du cours « Introduction au Machine Learning et Deep Learning », ENSIAS,
 
 | Membre | Code | Rapport |
 |---|---|---|
-| (nom) | Exploration, prétraitement, KNN | Chapitre Données |
-| (nom) | Naive Bayes, arbre de décision | Chapitre État de l'art |
-| (nom) | SVM, MLP | Chapitre Modélisation : algorithmes, méthodologie |
-| (nom) | K-means, clustering hiérarchique, comparaison finale | Résultats, discussion, introduction et conclusion |
+| Aya Amiry | Exploration, prétraitement, KNN | Chapitre Données |
+| Mohammed-Ihab Rhahla | Naive Bayes, arbre de décision | Chapitre État de l'art |
+| Ayman Largou | SVM, MLP | Chapitre Modélisation : algorithmes, méthodologie |
+| Meriem Laabarta | K-means, clustering hiérarchique, comparaison finale | Résultats, discussion, introduction et conclusion |
 
 Chacun fait l'analyse des erreurs de ses propres algorithmes.
 
