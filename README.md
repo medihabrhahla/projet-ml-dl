@@ -6,9 +6,9 @@ Projet du cours « Introduction au Machine Learning et Deep Learning », ENSIAS,
 
 ## Sujet
 
-- Problématique : à choisir
-- Jeu de données (données structurées) : à choisir, avec le lien de la source
-- Variable cible : à préciser
+- Problématique : prédire si une visite sur un site e-commerce aboutit à un achat (classification binaire)
+- Jeu de données (données structurées) : [Online Shoppers Purchasing Intention](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset), UCI, 12 330 visites et 17 variables
+- Variable cible : `Revenue` (achat ou non), 15,5 % d'achats
 
 ## Équipe et répartition (proposition)
 
